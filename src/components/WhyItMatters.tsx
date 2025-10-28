@@ -74,7 +74,6 @@ export function WhyItMatters() {
                   rotate: 360,
                   scale: 1.1,
                 }}
-                transition={{ duration: 0.6, type: "spring" }}
                 className="w-16 h-16 mx-auto bg-gradient-to-br from-[#1DC1A8] to-[#16B39A] rounded-2xl flex items-center justify-center mb-5 shadow-lg group-hover:shadow-xl"
                 animate={{
                   boxShadow: [
@@ -83,7 +82,7 @@ export function WhyItMatters() {
                     "0 4px 6px rgba(29, 193, 168, 0.1)",
                   ],
                 }}
-                transition={{ duration: 2, repeat: Infinity }}
+                transition={{ duration: 0.6, type: "spring", boxShadow: { duration: 2, repeat: Infinity } }}
               >
                 <benefit.icon className="w-8 h-8 text-white" />
               </motion.div>
