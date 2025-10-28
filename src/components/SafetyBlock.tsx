@@ -18,7 +18,6 @@ export function SafetyBlock() {
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              transition={{ delay: 0.2 }}
               whileHover={{ scale: 1.2, rotate: 5 }}
               animate={{ 
                 y: [0, -10, 0],
@@ -34,7 +33,6 @@ export function SafetyBlock() {
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              transition={{ delay: 0.3 }}
               whileHover={{ scale: 1.2, rotate: -5 }}
               animate={{ 
                 y: [0, -10, 0],
